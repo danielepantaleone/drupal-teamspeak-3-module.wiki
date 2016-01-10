@@ -15,7 +15,7 @@ Before you connect to your server go to `Settings/Options --> Application`:
 1. Activate the checkbox "Use advanced rights system".  
 2. If you connected to your server, reconnect.
 
-## Create an Admin Server Query account on your Teamspeak 3 server.
+## Create an Admin Server Query account
 
 To allow the module on inspect your Teamspeak 3 server status you need to setup an Admin Server Query account. To do so you referer to [this tutorial](https://www.youtube.com/watch?v=ndRc-wDBK8Y) that will guide you across the steps needed to accomplish this task. Once the account is created keep note of the login credentials since you will need them to setup the Drupal module.
 
