@@ -1,36 +1,29 @@
-Welcome to the drupal-teamspeak-3-module wiki!
+## Preamble
 
-###preamble
+First I like to say that I am not the Author of this module, but it is a great one so I start to support it by writing a documentation. If you like to reach me you can do so on [drupal.org](https://www.drupal.org/) at [dinmikkith](https://www.drupal.org/u/dinmikkith). If you have a GitHub account you can send a message to [horvan](https://github.com/horvan).
 
-First I like to say that I am not the Author of this modul. But it is a great one so I start to support it by writing a documentation. If you like to reach me you can do so on drupal.org. at dinmikkith. If you have a GitHub account you send a message to @horvan - You are free to edit this an make it a bit nicer!
+## Setting up the TeamSpeak 3 Server
 
-#Troubleshouting
+1. Install the Teamspeak 3 server as usual.
+2. Add your IP of your webserver to the `query_ip_whitelist.txt` file in the Teamspeak 3 server installation folder.
+3. Restart your Teamspeak 3 server.
 
-If you have some trouble with this module don't worry. This guild will tell you step by step how to get a teamspeak-Viewer like the one at ts-viewer.com for your drupal installation.
-## Setting up the TeamSpeak3 Server
-1. Install the server as usual.
-2. add your servers IP to the query_ip_whitelist.txt in the servers installation folder
-3 restart the server
- ## Setting up your Client
-Before you connect to your server go to Settings/Options --> Application 
-1. Activate the checkbox "Use advanced rights system"
-2. If you connected to your server dissconnect.
+## Setting up your Client
 
+Before you connect to your server go to `Settings/Options --> Application`:  
 
-##Add advanced rights for the user group guest
-use [This Guide](https://www.tsviewer.com/index.php?page=faq&id=6) to sset up advanced permissions for Teamspeak 3 guests. 
+1. Activate the checkbox "Use advanced rights system".  
+2. If you connected to your server, reconnect.
+
+## Create an Admin Server Query account on your Teamspeak 3 server.
+
+To allow the module on inspect your Teamspeak 3 server status you need to setup an Admin Server Query account. To do so you referer to [this tutorial](https://www.youtube.com/watch?v=ndRc-wDBK8Y) that will guide you across the steps needed to accomplish this task. Once the account is created keep note of the login credentials since you will need them to setup the Drupal module.
+
 ## Setting up the  module
-1. yourdomain.com/admin/config/gaming/teamspeak
-2. In Address: enter the Ip you have added to the whitelistfile on your server 127.0.0.1 may work (not tested)
-3. Go to the authentications tab
-4. Add a generic user-name like "ts-viewer" (without brackets)
-5. Enter your servers Password and hit save
-6 Set viewing rights by role at yourdomain.com/admin/people/permissions
-7. Place the block wherever you like with the blocksystem at yourdomain.com/admin/structure/block 
 
-##Tested with
-
-At the time I was writing this guide I tested the module with:
-
-drupal 7.41
-Teamspeak Server 3.0.11.4
+1. Navigate to `yourdomain.com/admin/config/gaming/teamspeak` (if you have clean URLs enabled).
+2. In `Address` add the IP of your Teamspeak 3 server (you can use `127.0.0.1` if on the same machine).
+3. Adjust server query port and virtual server id according to your Teamspeak 3 server configuration. Note that if you didn't change those settings on your Teamspeak 3 server you can leave default values.
+4. Go to the `Authentication` tab and fill in your Teamspeak 3 Admin Server Query account credentials and save the configuration.
+5. Navigate to `yourdomain.com/admin/people/permissions` to adjust permissions according to your needs.
+6. Navigate to `yourdomain.com/admin/structure/block` and move the Teamspeak 3 block in a visible area of your theme.
